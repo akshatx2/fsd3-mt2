@@ -1,4 +1,6 @@
-const API = 'http://localhost:5000/api/items'
+const API = `${
+  import.meta.env.VITE_API_URL || 'http://localhost:5000/api'
+}/items`
 
 // Get all items
 export const getItems = async () => {
